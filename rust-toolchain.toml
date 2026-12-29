@@ -1,0 +1,4 @@
+[toolchain]
+channel = "stable"
+# Linux isn't fully supported yet. Well, neither is Windows, but Windows is in active development.
+targets = ["x86_64-pc-windows-msvc", "x86_64-unknown-linux-gnu"]
